@@ -35,16 +35,15 @@ const main = async () => {
   await async.eachLimit(issues, 5, async (issue) => {
     const posts = await getIssue(issue);
     writeIssueRss(issue, posts);
-  }, (err) => {
-    if (err) {
-      throw new Error(err);
-    }
-
-    const calibreRecipe = 'calibre.recipe';
-    fs.copyFileSync(calibreRecipe, `${config.outputDir}/${calibreRecipe}`);
-
-    generateHtmlDirectory(issues);
   });
+
+  const calibreRecipe = 'calibre.recipe';
+  fs.copyFileSync(calibreRecipe, `${config.outputDir}/${calibreRecipe}`);
+
+  generateHtmlDirectory(issues);
 };
 
-main();
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
