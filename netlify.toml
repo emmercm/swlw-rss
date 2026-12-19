@@ -3,4 +3,5 @@ command = "npm test && node index"
 publish = "build/"
 
 [build.environment]
+NODE_VERSION = "24"
 TZ = "America/Detroit"

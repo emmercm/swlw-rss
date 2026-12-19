@@ -5,6 +5,7 @@
     "strict": ["error", "global"]
   },
   "parserOptions": {
+    "ecmaVersion": 2022,
     "sourceType": "script"
   },
   "overrides": [

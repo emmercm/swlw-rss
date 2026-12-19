@@ -23,18 +23,20 @@
     "test": "eslint ."
   },
   "dependencies": {
-    "async": "^3.2.0",
-    "cheerio": "^1.0.0-rc.3",
-    "handlebars": "^4.7.6",
-    "luxon": "^1.25.0",
-    "make-fetch-happen": "^8.0.10",
+    "async": "^3.2.6",
+    "cheerio": "^1.2.0",
+    "handlebars": "^4.7.10",
+    "luxon": "^3.7.2",
+    "make-fetch-happen": "^16.0.2",
     "rss": "^1.2.2",
-    "url-exist": "^2.0.2"
+    "url-exist": "^3.0.1"
   },
   "devDependencies": {
-    "eslint": "^7.13.0",
-    "eslint-config-airbnb-base": "^14.2.1",
-    "eslint-plugin-import": "^2.22.1"
+    "eslint": "^8.57.1",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0"
   },
-  "engines": {}
+  "engines": {
+    "node": ">=24.15.0"
+  }
 }
